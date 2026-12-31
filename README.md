@@ -1,6 +1,6 @@
 # Merchant Churn Dashboard
 
-A simple AI-inspired dashboard that identifies merchants at risk of churning and recommends the next best action based on business health indicators.
+A simple rule-based dashboard that identifies merchants at risk of churning and recommends the next best action based on business health indicators.
 
 ## Overview
 
