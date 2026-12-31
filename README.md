@@ -121,4 +121,4 @@ Parth Mishra
 
 ---
 
-This project was created as part of a CX AI-Proficiency Build Round to demonstrate product thinking, requirement analysis, and frontend development skills.
+Rule-based churn-risk dashboard — it flags risk from business signals and recommends next actions; it is not an ML churn-prediction model.
